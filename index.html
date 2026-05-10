@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+</div>
+</section>
+
+<section class="alias">
+<h2>TU REGALO 🤍</h2>
+
+<p>
+Tu presencia ya es el mejor regalo.<br>
+Si querés colaborar con mi celebración, te dejo mi alias:
+</p>
+
+<div class="aliasbox">
+<h3>ALIAS</h3>
+<h1 id="aliasText">DESICUMPLE40</h1>
+
+<button class="copybtn" onclick="copyAlias()">
+COPIAR ALIAS
+</button>
+</div>
+</section>
+
+<footer>
+AXÉ · AMOR · GRATITUD · CELEBRACIÓN<br>
+🐚 TE ESPERO 🤍
+</footer>
+
+<script>
+const targetDate = new Date("2026-09-05T18:00:00").getTime();
+
+function updateCountdown(){
+const now = new Date().getTime();
+const distance = targetDate - now;
+
+const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+ document.getElementById("days").innerHTML = days;
+ document.getElementById("hours").innerHTML = hours;
+ document.getElementById("minutes").innerHTML = minutes;
+ document.getElementById("seconds").innerHTML = seconds;
+}
+
+setInterval(updateCountdown,1000);
+updateCountdown();
+
+function copyAlias(){
+const text = document.getElementById("aliasText").innerText;
+navigator.clipboard.writeText(text);
+alert("Alias copiado 🤍");
+}
+</script>
+
+</body>
+</html>
